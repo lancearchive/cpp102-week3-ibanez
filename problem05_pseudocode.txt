@@ -1,0 +1,10 @@
+START
+INPUT item1
+INPUT item2
+INPUT item3
+INPUT price1
+INPUT price2
+INPUT price3
+PROCESS sum = price1 + price2 + price3
+DISPLAY sum
+END

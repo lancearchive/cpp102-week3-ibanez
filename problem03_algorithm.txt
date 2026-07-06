@@ -1,0 +1,5 @@
+Step 1: START
+Step 2: Input the hourly rate and number of hours worked
+Step 3: Compute the gross pay: gross pay = hourly rate × number of hours worked
+Step 4: Display the gross pay
+Step 5: END

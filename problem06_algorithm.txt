@@ -1,0 +1,6 @@
+Step 1: START
+Step 2: Input the hourly rate, overtime hours, regular hours, 
+Step 3: Compute the overtime pay: overtime pay = overtime hourly rate × overtime hours
+Step 4: Compute the total gross pay: total gross pay = hourly rate × overtime pay
+Step 4: Display the total gross pay
+Step 5: END

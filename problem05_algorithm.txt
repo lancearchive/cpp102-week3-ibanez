@@ -1,0 +1,5 @@
+Step 1: START
+Step 2: Input the item1, item2, item3, price1, price2, price3
+Step 3: Compute the sum: sum = price1 + price2 + price3
+Step 4: Display the sum
+Step 5: END

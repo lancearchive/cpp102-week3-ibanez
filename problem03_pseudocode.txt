@@ -1,0 +1,6 @@
+START
+INPUT hourly rate
+INPUT number of hours worked
+PROCESS gross pay = hourly rate × numbers of hours worked
+DISPLAY gross pay
+END

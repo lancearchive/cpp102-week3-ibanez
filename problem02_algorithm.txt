@@ -1,0 +1,5 @@
+Step 1: START
+Step 2: Input the length and width
+Step 3: Compute the area: area = length × width
+Step 4: Display the area
+Step 5: END
